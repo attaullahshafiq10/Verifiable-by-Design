@@ -13,6 +13,15 @@ A trust-anchored architecture providing end-to-end provenance anchoring, verifia
 Add brief instructions here on how to run or reproduce your code (e.g., requirements, setup, and main script).
 
 ```bash
-# Example
-git clone [https://github.com/your-username/your-repo.git](https://github.com/your-username/your-repo.git)
-cd your-repo
+git clone [https://github.com/attaullahshafiq10/Verifiable-by-Design.git](https://github.com/attaullahshafiq10/Verifiable-by-Design.git)
+cd Verifiable-by-Design
+
+
+
+@article{attaullah2026verifiable,
+  author  = {Attaullah, Hafiz Muhammad and others},
+  title   = {Verifiable by Design: A Trust-Anchored Architecture for Closed-Loop IoT Healthcare Services},
+  journal = {IEEE Internet of Things Magazine},
+  year    = {2026},
+  doi     = {10.1109/MIOT.2026.3756402}
+}
